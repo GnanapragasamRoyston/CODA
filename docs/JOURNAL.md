@@ -4,38 +4,34 @@ La session suivante lit ce fichier en premier. Entrées les plus récentes en ha
 
 ---
 
-## 2026-12-08 — Session 1 : lancement de la phase A (Démarrage)
+## 2026-12-08 — Session 1 : phase A (Démarrage) — terminée, en attente de validation
 
 ### Fait
-- Lecture de `CLAUDE.md` et `SPEC.md`. Plan de la phase A présenté à Royston.
 - **Décisions de Royston :**
-  - Thème : **A — Rencontre et vie quotidienne** (se présenter, famille, émotions, météo, temps, école/travail, sorties).
-  - Alphabet : **B — demander l'accord de Laura Jauvert** pour sa vidéo « Alphabet et Chiffres en LSF ». Si elle refuse ou ne répond pas : **A — Royston se filme**.
-  - Associations : Val-de-Marne (94).
-  - Royston ne signe pas la LSF et ne connaît pas encore de personnes sourdes ou signeuses.
-- **Constats :**
-  - LSF_data (GitHub `parlr/lsf-data`) : 572 vidéos de la signeuse `jauvert`, 100 `elix`, 469 `education-nationale`. Pas d'alphabet.
-  - Les vidéos YouTube de Laura Jauvert (alphabet + « 300 mots du quotidien ») sont sous **licence Creative Commons de paternité (CC BY)**, d'après les informations YouTube de chaque vidéo. La licence MIT de lsf-data est celle d'Édouard Lopez (auteur du dépôt) : on cite Laura Jauvert en plus.
-  - Chaîne `@jauvertlaura3387` : aucun e-mail ni lien affiché.
-  - Google Drive accessible ; dossier `CODA / 1. Récaps et diapos` présent.
-  - Machine : git, Node 24, npm, gh (non connecté), uv présents. **Python, make et ffmpeg absents.**
-- Brouillons rédigés :
-  - `docs/messages/01-laura-jauvert.md` (version longue + commentaire YouTube court)
-  - `docs/messages/02-associations-94.md` (6 pistes à vérifier + message type)
+  - Thème : **A — Rencontre et vie quotidienne** (ADR 002).
+  - Alphabet : vidéo « Alphabet et Chiffres en LSF » de **Laura Jauvert** (licence CC BY), **sans demander son accord pour l'instant** ; on la cite et on la remercie partout (ADR 003). Le message `docs/messages/01-laura-jauvert.md` n'est pas envoyé.
+  - Associations : Val-de-Marne (94). Royston ne signe pas et ne connaît pas encore de personnes sourdes ou signeuses.
+  - Vocabulaire : **194 mots, tous gardés** (`data/validation_vocabulaire.csv`, export de la page de validation, 2026-12-08 00:25).
+- **Dépôt** : https://github.com/GnanapragasamRoyston/CODA (public), branche `main`, premier commit `6fee7ff`.
+- **CI verte** sur ce commit : [pipeline](https://github.com/GnanapragasamRoyston/CODA/actions/runs/47945456155) et [web](https://github.com/GnanapragasamRoyston/CODA/actions/runs/47945455900).
+- **Pipeline** (Python 3.12 via uv) : `download.py` (index des 1 141 vidéos → `data/lsf_data_index.csv`), `vocabulary.py` (contrôle du vocabulaire), `vocab_page.py` (page de validation). 37 tests, couverture 96 %.
+- **Site** : Next.js 16, accueil provisoire avec crédit à Laura Jauvert ; Vitest (3 tests) et Playwright (ordinateur + téléphone).
+- **Docs** : SPEC déplacée dans `docs/`, architecture, ADR 001-003, `data/SOURCES.md`, `LEARNING.md` (phase A), messages aux associations.
+- **Revue de code** : 3 bugs corrigés avec tests (ligatures œ/æ effacées dans les gloses, catégories en double dans la page, gloses en double non bloquées) + 6 détails corrigés.
+- **Récap A** déposé dans Drive : `CODA / 1. Récaps et diapos / Récap A – Démarrage` (Google Slides, 6 diapos) : https://docs.google.com/presentation/d/1bGjWv8YzsRnXQQ-01B7OB3WE0Z51rIKcbsksKT5hARo/edit
+
+### Constats utiles pour la suite
+- Les vidéos jauvert font **853×480** (et non 640×480 comme dans la SPEC). Images par seconde : à mesurer en phase B.
+- Les vidéos jauvert viennent de **plusieurs tournages** (ex. `bonjour`, `fille` : plan large, autre décor ; `famille`, `maman` : plan serré). La normalisation (repère épaules, échelle) de la phase B est donc indispensable.
+- jsDelivr refuse les noms de fichiers accentués : on passe par `raw.githubusercontent.com`.
 
 ### En cours
-- Phase A : squelette du dépôt pas encore créé (en attente des réponses ci-dessous).
+- Rien. La phase A attend la validation de Royston.
 
 ### Prochaine action
-1. Royston : relire et envoyer les deux messages ; répondre aux questions en attente.
-2. Claude : installer les outils, créer le squelette du dépôt (arborescence, Makefile, CI, docs), puis proposer `vocabulaire.csv` (150 à 200 mots, signeuse jauvert) avec une page de vérification.
+1. **Royston** : valider la phase A ; confirmer que c'est bien lui qui a exporté `validation_vocabulaire.csv` ; vérifier et envoyer les messages aux associations du 94 (`docs/messages/02-associations-94.md`).
+2. **Claude** (après validation) : `/plan` de la phase B — téléchargement des 194 vidéos + alphabet, extraction MediaPipe, nettoyage, score qualité, page de vérification des signes.
 
-### En attente de Royston
-- Plan de la phase A : validé ?
-- Dépôt GitHub `coda` : public ou privé ? Pseudo GitHub ? `gh auth login` à lancer.
-- Accord pour installer Python 3.11 (via uv), make et ffmpeg (via winget).
-- Alphabet : comme la vidéo est sous CC BY, peut-on l'utiliser **en la citant** si Laura ne répond pas, plutôt que de passer à A ?
-
-### Problèmes
-- Aucun contact direct trouvé pour Laura Jauvert.
-- Peu d'associations sourdes clairement actives dans le 94 trouvées en ligne : coordonnées à vérifier.
+### Problèmes / en attente
+- `make` et ffmpeg ne sont pas installés sur la machine de Royston (seul Python a été autorisé). Les commandes du Makefile marchent à la main (`cd pipeline && uv run …`). ffmpeg sera peut-être nécessaire en phase B : à demander.
+- Les coordonnées des associations du 94 sont à vérifier avant envoi.
