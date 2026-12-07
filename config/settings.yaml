@@ -1,0 +1,21 @@
+# Réglages du pipeline CODA. Les valeurs marquées « à calibrer » seront fixées en phase B
+# à partir des mesures réelles (reports/signes_qualite.json), pas devinées.
+
+source:
+  repo: parlr/lsf-data
+  branch: master
+  preferred_signer: jauvert   # un seul signeur pour la cohérence visuelle (SPEC § 2.1)
+
+video:
+  # Mesuré le 2026-12-08 sur quelques vidéos jauvert : 853x480. Le fps reste à mesurer.
+  expected_resolution: [853, 480]
+
+quality:                      # à calibrer en phase B
+  max_missing_hand_ratio: null
+  max_jump: null
+  min_duration_s: null
+  max_duration_s: null
+
+export:
+  target_fps: null            # à décider en phase B (rééchantillonnage sans inventer de mouvement)
+  decimals: 3

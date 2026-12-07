@@ -1,0 +1,28 @@
+name: CI pipeline (Python)
+
+on:
+  push:
+    branches: [main]
+    paths: ["pipeline/**", "data/**", "config/**", ".github/workflows/ci-pipeline.yml"]
+  pull_request:
+    paths: ["pipeline/**", "data/**", "config/**", ".github/workflows/ci-pipeline.yml"]
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv python install 3.12
+      - run: uv sync --locked
+      - name: Style (ruff)
+        run: uv run ruff check . && uv run ruff format --check .
+      - name: Tests (pytest)
+        run: uv run pytest --cov=coda_pipeline --cov-report=term-missing
+      - name: Contrôle du vocabulaire
+        run: uv run python -m coda_pipeline.vocabulary

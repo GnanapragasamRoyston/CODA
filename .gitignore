@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Données lourdes ou régénérables (SPEC § 11)
+data/raw/
+data/poses_raw/
+*.task
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Pages de vérification générées localement
+pipeline/verify/out/
+
+# Node / Next.js
+node_modules/
+web/.next/
+web/out/
+web/test-results/
+web/playwright-report/
+web/blob-report/
+*.tsbuildinfo
+
+# Divers
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
+
+# État local des extensions de Claude Code
+.omc/

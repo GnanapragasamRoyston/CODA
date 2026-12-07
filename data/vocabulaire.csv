@@ -1,0 +1,195 @@
+mot,glose,fichier,signeur,categorie
+bonjour,BONJOUR,videos/jauvert/bonjour.webm,jauvert,salutations
+bonsoir,BONSOIR,videos/jauvert/bonsoir.webm,jauvert,salutations
+au revoir,AU-REVOIR,videos/jauvert/au revoir.webm,jauvert,salutations
+à bientôt,A-BIENTOT,videos/jauvert/à bientôt.webm,jauvert,salutations
+à tout à l'heure,A-TOUT-A-L-HEURE,videos/jauvert/à tout à l'heure.webm,jauvert,salutations
+bonne journée,BONNE-JOURNEE,videos/jauvert/bonne journée.webm,jauvert,salutations
+bonne soirée,BONNE-SOIREE,videos/jauvert/bonne soirée.webm,jauvert,salutations
+ça va,CA-VA,videos/jauvert/ça va.webm,jauvert,salutations
+merci,MERCI,videos/jauvert/merci.webm,jauvert,salutations
+de rien,DE-RIEN,videos/jauvert/de rien.webm,jauvert,salutations
+s'il vous plait,S-IL-VOUS-PLAIT,videos/jauvert/s'il vous plait.webm,jauvert,salutations
+pardon,PARDON,videos/jauvert/pardon.webm,jauvert,salutations
+bon appétit,BON-APPETIT,videos/jauvert/bon appétit.webm,jauvert,salutations
+non merci,NON-MERCI,videos/jauvert/non merci.webm,jauvert,salutations
+oui,OUI,videos/jauvert/oui.webm,jauvert,réponses
+non,NON,videos/jauvert/non.webm,jauvert,réponses
+je suis d'accord,JE-SUIS-D-ACCORD,videos/jauvert/je suis d'accord.webm,jauvert,réponses
+pas d'accord,PAS-D-ACCORD,videos/jauvert/pas d'accord.webm,jauvert,réponses
+compris,COMPRIS,videos/jauvert/compris.webm,jauvert,réponses
+pas compris,PAS-COMPRIS,videos/jauvert/pas compris.webm,jauvert,réponses
+je sais,JE-SAIS,videos/jauvert/je sais.webm,jauvert,réponses
+je ne sais pas,JE-NE-SAIS-PAS,videos/jauvert/je ne sais pas.webm,jauvert,réponses
+je connais,JE-CONNAIS,videos/jauvert/je connais.webm,jauvert,réponses
+je ne connais pas,JE-NE-CONNAIS-PAS,videos/jauvert/je ne connais pas.webm,jauvert,réponses
+je crois,JE-CROIS,videos/jauvert/je crois.webm,jauvert,réponses
+pas grave,PAS-GRAVE,videos/jauvert/pas grave.webm,jauvert,réponses
+dommage,DOMMAGE,videos/jauvert/dommage.webm,jauvert,réponses
+super,SUPER,videos/jauvert/super.webm,jauvert,réponses
+attention,ATTENTION,videos/jauvert/attention.webm,jauvert,réponses
+comment ?,COMMENT,videos/jauvert/comment ?.webm,jauvert,questions
+où ?,OU,videos/jauvert/où ?.webm,jauvert,questions
+quand ?,QUAND,videos/jauvert/quand ?.webm,jauvert,questions
+qui ?,QUI,videos/jauvert/qui ?.webm,jauvert,questions
+quoi ?,QUOI,videos/jauvert/quoi ?.webm,jauvert,questions
+pourquoi ?,POURQUOI,videos/jauvert/pourquoi ?.webm,jauvert,questions
+combien ?,COMBIEN,videos/jauvert/combien ?.webm,jauvert,questions
+moi,MOI,videos/jauvert/moi.webm,jauvert,personnes et pronoms
+toi,TOI,videos/jauvert/toi.webm,jauvert,personnes et pronoms
+"lui, elle",IL-ELLE,"videos/jauvert/lui, elle.webm",jauvert,personnes et pronoms
+nous,NOUS,videos/jauvert/nous.webm,jauvert,personnes et pronoms
+vous,VOUS,videos/jauvert/vous.webm,jauvert,personnes et pronoms
+eux,EUX,videos/jauvert/eux.webm,jauvert,personnes et pronoms
+"ma, mes",MON,"videos/jauvert/ma, mes.webm",jauvert,personnes et pronoms
+"ton, ta, tes",TON,"videos/jauvert/ton, ta, tes.webm",jauvert,personnes et pronoms
+prénom,PRENOM,videos/jauvert/prénom.webm,jauvert,personnes et pronoms
+homme,HOMME,videos/jauvert/homme.webm,jauvert,personnes et pronoms
+femme,FEMME,videos/jauvert/femme.webm,jauvert,personnes et pronoms
+garçon,GARCON,videos/jauvert/garçon.webm,jauvert,personnes et pronoms
+ami·e,AMI,videos/jauvert/ami·e.webm,jauvert,personnes et pronoms
+voisin,VOISIN,videos/jauvert/voisin.webm,jauvert,personnes et pronoms
+monsieur,MONSIEUR,videos/jauvert/monsieur.webm,jauvert,personnes et pronoms
+madame,MADAME,videos/jauvert/madame.webm,jauvert,personnes et pronoms
+jeune,JEUNE,videos/jauvert/jeune.webm,jauvert,personnes et pronoms
+tout le monde,TOUT-LE-MONDE,videos/jauvert/tout le monde.webm,jauvert,personnes et pronoms
+sourd,SOURD,videos/jauvert/sourd.webm,jauvert,sourds et langues
+entendant,ENTENDANT,videos/jauvert/entendant.webm,jauvert,sourds et langues
+mal-entendant,MALENTENDANT,videos/jauvert/mal-entendant.webm,jauvert,sourds et langues
+LSF,LSF,videos/jauvert/LSF.webm,jauvert,sourds et langues
+langue,LANGUE,videos/jauvert/langue.webm,jauvert,sourds et langues
+français (langue),FRANCAIS,videos/jauvert/français (langue).webm,jauvert,sourds et langues
+signé,SIGNE,videos/jauvert/signé.webm,jauvert,sourds et langues
+communiquer,COMMUNIQUER,videos/jauvert/communiquer.webm,jauvert,sourds et langues
+apprendre,APPRENDRE,videos/jauvert/apprendre.webm,jauvert,sourds et langues
+comprendre,COMPRENDRE,videos/jauvert/comprendre.webm,jauvert,sourds et langues
+famille,FAMILLE,videos/jauvert/famille.webm,jauvert,famille
+maman,MAMAN,videos/jauvert/maman.webm,jauvert,famille
+papa,PAPA,videos/jauvert/papa.webm,jauvert,famille
+parent,PARENT,videos/jauvert/parent.webm,jauvert,famille
+frère,FRERE,videos/jauvert/frère.webm,jauvert,famille
+soeur,SOEUR,videos/jauvert/soeur.webm,jauvert,famille
+enfant,ENFANT,videos/jauvert/enfant.webm,jauvert,famille
+bébé,BEBE,videos/jauvert/bébé.webm,jauvert,famille
+fils,FILS,videos/jauvert/fils.webm,jauvert,famille
+fille,FILLE,videos/jauvert/fille.webm,jauvert,famille
+grand-mère,GRAND-MERE,videos/jauvert/grand-mère.webm,jauvert,famille
+grand-père,GRAND-PERE,videos/jauvert/grand-père.webm,jauvert,famille
+oncle,ONCLE,videos/jauvert/oncle.webm,jauvert,famille
+tante,TANTE,videos/jauvert/tante.webm,jauvert,famille
+cousin,COUSIN,videos/jauvert/cousin.webm,jauvert,famille
+marier,MARIER,videos/jauvert/marier.webm,jauvert,famille
+content,CONTENT,videos/jauvert/content.webm,jauvert,émotions
+pas content,PAS-CONTENT,videos/jauvert/pas content.webm,jauvert,émotions
+triste,TRISTE,videos/jauvert/triste.webm,jauvert,émotions
+peur,PEUR,videos/jauvert/peur.webm,jauvert,émotions
+fatigué,FATIGUE,videos/jauvert/fatigué.webm,jauvert,émotions
+malade,MALADE,videos/jauvert/malade.webm,jauvert,émotions
+fier,FIER,videos/jauvert/fier.webm,jauvert,émotions
+rire,RIRE,videos/jauvert/rire.webm,jauvert,émotions
+pleurer,PLEURER,videos/jauvert/pleurer.webm,jauvert,émotions
+j'aime,J-AIME,videos/jauvert/j'aime.webm,jauvert,émotions
+je n'aime pas,JE-N-AIME-PAS,videos/jauvert/je n'aime pas.webm,jauvert,émotions
+adorer,ADORER,videos/jauvert/adorer.webm,jauvert,émotions
+amour,AMOUR,videos/jauvert/amour.webm,jauvert,émotions
+beau,BEAU,videos/jauvert/beau.webm,jauvert,description
+grand,GRAND,videos/jauvert/grand.webm,jauvert,description
+petit,PETIT,videos/jauvert/petit.webm,jauvert,description
+gentil,GENTIL,videos/jauvert/gentil.webm,jauvert,description
+méchant,MECHANT,videos/jauvert/méchant.webm,jauvert,description
+sympathique,SYMPATHIQUE,videos/jauvert/sympathique.webm,jauvert,description
+bon,BON,videos/jauvert/bon.webm,jauvert,description
+mauvais,MAUVAIS,videos/jauvert/mauvais.webm,jauvert,description
+bien,BIEN,videos/jauvert/bien.webm,jauvert,description
+différent,DIFFERENT,videos/jauvert/différent.webm,jauvert,description
+pareil,PAREIL,videos/jauvert/pareil.webm,jauvert,description
+il fait beau,IL-FAIT-BEAU,videos/jauvert/il fait beau.webm,jauvert,météo et saisons
+il pleut,IL-PLEUT,videos/jauvert/il pleut.webm,jauvert,météo et saisons
+il neige,IL-NEIGE,videos/jauvert/il neige.webm,jauvert,météo et saisons
+il y a du vent,IL-Y-A-DU-VENT,videos/jauvert/il y a du vent.webm,jauvert,météo et saisons
+chaud,CHAUD,videos/jauvert/chaud.webm,jauvert,météo et saisons
+froid,FROID,videos/jauvert/froid.webm,jauvert,météo et saisons
+soleil,SOLEIL,videos/jauvert/soleil.webm,jauvert,météo et saisons
+hiver,HIVER,videos/jauvert/hiver.webm,jauvert,météo et saisons
+été,ETE,videos/jauvert/été.webm,jauvert,météo et saisons
+printemps,PRINTEMPS,videos/jauvert/printemps.webm,jauvert,météo et saisons
+aujourd'hui,AUJOURD-HUI,videos/jauvert/aujourd'hui.webm,jauvert,temps
+hier,HIER,videos/jauvert/hier.webm,jauvert,temps
+demain,DEMAIN,videos/jauvert/demain.webm,jauvert,temps
+maintenant,MAINTENANT,videos/jauvert/maintenant.webm,jauvert,temps
+matin,MATIN,videos/jauvert/matin.webm,jauvert,temps
+midi,MIDI,videos/jauvert/midi.webm,jauvert,temps
+après-midi,APRES-MIDI,videos/jauvert/après-midi.webm,jauvert,temps
+soir,SOIR,videos/jauvert/soir.webm,jauvert,temps
+week-end,WEEK-END,videos/jauvert/week-end.webm,jauvert,temps
+avant,AVANT,videos/jauvert/avant.webm,jauvert,temps
+après,APRES,videos/jauvert/après.webm,jauvert,temps
+tôt,TOT,videos/jauvert/tôt.webm,jauvert,temps
+tard,TARD,videos/jauvert/tard.webm,jauvert,temps
+toujours,TOUJOURS,videos/jauvert/toujours.webm,jauvert,temps
+jamais,JAMAIS,videos/jauvert/jamais.webm,jauvert,temps
+souvent,SOUVENT,videos/jauvert/souvent.webm,jauvert,temps
+anniversaire,ANNIVERSAIRE,videos/jauvert/anniversaire.webm,jauvert,temps
+vacances,VACANCES,videos/jauvert/vacances.webm,jauvert,temps
+retard,RETARD,videos/jauvert/retard.webm,jauvert,temps
+maison,MAISON,videos/jauvert/maison.webm,jauvert,lieux et transports
+ville,VILLE,videos/jauvert/ville.webm,jauvert,lieux et transports
+école,ECOLE,videos/jauvert/école.webm,jauvert,lieux et transports
+bureau,BUREAU,videos/jauvert/bureau.webm,jauvert,lieux et transports
+hôpital,HOPITAL,videos/jauvert/hôpital.webm,jauvert,lieux et transports
+restaurant,RESTAURANT,videos/jauvert/restaurant.webm,jauvert,lieux et transports
+cinéma,CINEMA,videos/jauvert/cinéma.webm,jauvert,lieux et transports
+gare,GARE,videos/jauvert/gare.webm,jauvert,lieux et transports
+mer,MER,videos/jauvert/mer.webm,jauvert,lieux et transports
+montagne,MONTAGNE,videos/jauvert/montagne.webm,jauvert,lieux et transports
+Paris,PARIS,videos/jauvert/Paris.webm,jauvert,lieux et transports
+voiture,VOITURE,videos/jauvert/voiture.webm,jauvert,lieux et transports
+train,TRAIN,videos/jauvert/train.webm,jauvert,lieux et transports
+bus,BUS,videos/jauvert/bus.webm,jauvert,lieux et transports
+avion,AVION,videos/jauvert/avion.webm,jauvert,lieux et transports
+vélo,VELO,videos/jauvert/vélo.webm,jauvert,lieux et transports
+travailler,TRAVAILLER,videos/jauvert/travailler.webm,jauvert,travail et études
+élève,ELEVE,videos/jauvert/élève.webm,jauvert,travail et études
+"instituteur, professeur",PROFESSEUR,"videos/jauvert/instituteur, professeur.webm",jauvert,travail et études
+stage,STAGE,videos/jauvert/stage.webm,jauvert,travail et études
+diplôme,DIPLOME,videos/jauvert/diplôme.webm,jauvert,travail et études
+médecin,MEDECIN,videos/jauvert/médecin.webm,jauvert,travail et études
+jouer,JOUER,videos/jauvert/jouer.webm,jauvert,loisirs
+danser,DANSER,videos/jauvert/danser.webm,jauvert,loisirs
+nager,NAGER,videos/jauvert/nager.webm,jauvert,loisirs
+foot,FOOT,videos/jauvert/foot.webm,jauvert,loisirs
+film,FILM,videos/jauvert/film.webm,jauvert,loisirs
+photo,PHOTO,videos/jauvert/photo.webm,jauvert,loisirs
+livre,LIVRE,videos/jauvert/livre.webm,jauvert,loisirs
+fête,FETE,videos/jauvert/fête.webm,jauvert,loisirs
+manger,MANGER,videos/jauvert/manger.webm,jauvert,repas
+boire,BOIRE,videos/jauvert/boire.webm,jauvert,repas
+eau,EAU,videos/jauvert/eau.webm,jauvert,repas
+café,CAFE,videos/jauvert/café.webm,jauvert,repas
+pain,PAIN,videos/jauvert/pain.webm,jauvert,repas
+gâteau,GATEAU,videos/jauvert/gâteau.webm,jauvert,repas
+payer,PAYER,videos/jauvert/payer.webm,jauvert,repas
+aller,ALLER,videos/jauvert/aller.webm,jauvert,verbes du quotidien
+venir,VENIR,videos/jauvert/venir.webm,jauvert,verbes du quotidien
+partir,PARTIR,videos/jauvert/partir.webm,jauvert,verbes du quotidien
+habiter,HABITER,videos/jauvert/habiter.webm,jauvert,verbes du quotidien
+dormir,DORMIR,videos/jauvert/dormir.webm,jauvert,verbes du quotidien
+regarder,REGARDER,videos/jauvert/regarder.webm,jauvert,verbes du quotidien
+dire,DIRE,videos/jauvert/dire.webm,jauvert,verbes du quotidien
+demander,DEMANDER,videos/jauvert/demander.webm,jauvert,verbes du quotidien
+attendre,ATTENDRE,videos/jauvert/attendre.webm,jauvert,verbes du quotidien
+chercher,CHERCHER,videos/jauvert/chercher.webm,jauvert,verbes du quotidien
+"donner, rendre",DONNER,"videos/jauvert/donner, rendre.webm",jauvert,verbes du quotidien
+acheter,ACHETER,videos/jauvert/acheter.webm,jauvert,verbes du quotidien
+rencontrer,RENCONTRER,videos/jauvert/rencontrer.webm,jauvert,verbes du quotidien
+inviter,INVITER,videos/jauvert/inviter.webm,jauvert,verbes du quotidien
+écrire,ECRIRE,videos/jauvert/écrire.webm,jauvert,verbes du quotidien
+oublier,OUBLIER,videos/jauvert/oublier.webm,jauvert,verbes du quotidien
+commencer,COMMENCER,videos/jauvert/commencer.webm,jauvert,verbes du quotidien
+finir,FINIR,videos/jauvert/finir.webm,jauvert,verbes du quotidien
+je veux,JE-VEUX,videos/jauvert/je veux.webm,jauvert,envies et possibilités
+je ne veux pas,JE-NE-VEUX-PAS,videos/jauvert/je ne veux pas.webm,jauvert,envies et possibilités
+je peux,JE-PEUX,videos/jauvert/je peux.webm,jauvert,envies et possibilités
+je ne peux pas,JE-NE-PEUX-PAS,videos/jauvert/je ne peux pas.webm,jauvert,envies et possibilités
+j'ai,J-AI,videos/jauvert/j'ai.webm,jauvert,envies et possibilités
+je n'ai pas,JE-N-AI-PAS,videos/jauvert/je n'ai pas.webm,jauvert,envies et possibilités
