@@ -1,0 +1,1562 @@
+{
+  "BONJOUR": {
+    "frames": 35,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.571,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "BONSOIR": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.683,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "AU-REVOIR": {
+    "frames": 48,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.604,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "A-BIENTOT": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.605,
+    "right": 0.684,
+    "any_hand": 0.895,
+    "face": 1.0
+  },
+  "A-TOUT-A-L-HEURE": {
+    "frames": 44,
+    "pose": 1.0,
+    "left": 0.545,
+    "right": 0.682,
+    "any_hand": 0.727,
+    "face": 1.0
+  },
+  "BONNE-JOURNEE": {
+    "frames": 50,
+    "pose": 1.0,
+    "left": 0.42,
+    "right": 0.78,
+    "any_hand": 0.78,
+    "face": 1.0
+  },
+  "BONNE-SOIREE": {
+    "frames": 42,
+    "pose": 1.0,
+    "left": 0.238,
+    "right": 0.643,
+    "any_hand": 0.667,
+    "face": 1.0
+  },
+  "CA-VA": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.75,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "MERCI": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.976,
+    "right": 0.756,
+    "any_hand": 0.976,
+    "face": 1.0
+  },
+  "DE-RIEN": {
+    "frames": 43,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.605,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "S-IL-VOUS-PLAIT": {
+    "frames": 45,
+    "pose": 1.0,
+    "left": 0.289,
+    "right": 0.911,
+    "any_hand": 0.911,
+    "face": 1.0
+  },
+  "PARDON": {
+    "frames": 48,
+    "pose": 1.0,
+    "left": 0.896,
+    "right": 0.688,
+    "any_hand": 0.979,
+    "face": 1.0
+  },
+  "BON-APPETIT": {
+    "frames": 35,
+    "pose": 1.0,
+    "left": 0.571,
+    "right": 0.743,
+    "any_hand": 0.829,
+    "face": 1.0
+  },
+  "NON-MERCI": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.55,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "OUI": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.8,
+    "right": 0.65,
+    "any_hand": 0.85,
+    "face": 1.0
+  },
+  "NON": {
+    "frames": 58,
+    "pose": 1.0,
+    "left": 0.603,
+    "right": 0.793,
+    "any_hand": 0.862,
+    "face": 1.0
+  },
+  "JE-SUIS-D-ACCORD": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.95,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "PAS-D-ACCORD": {
+    "frames": 45,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "COMPRIS": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.838,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "PAS-COMPRIS": {
+    "frames": 56,
+    "pose": 1.0,
+    "left": 0.821,
+    "right": 0.911,
+    "any_hand": 0.946,
+    "face": 1.0
+  },
+  "JE-SAIS": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.897,
+    "right": 0.949,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "JE-NE-SAIS-PAS": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.854,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "JE-CONNAIS": {
+    "frames": 34,
+    "pose": 1.0,
+    "left": 0.471,
+    "right": 0.882,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "JE-NE-CONNAIS-PAS": {
+    "frames": 42,
+    "pose": 1.0,
+    "left": 0.929,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "JE-CROIS": {
+    "frames": 33,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "PAS-GRAVE": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.659,
+    "right": 0.78,
+    "any_hand": 0.805,
+    "face": 1.0
+  },
+  "DOMMAGE": {
+    "frames": 42,
+    "pose": 1.0,
+    "left": 0.643,
+    "right": 0.976,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "SUPER": {
+    "frames": 31,
+    "pose": 1.0,
+    "left": 0.581,
+    "right": 0.839,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "ATTENTION": {
+    "frames": 49,
+    "pose": 1.0,
+    "left": 0.816,
+    "right": 0.898,
+    "any_hand": 0.898,
+    "face": 1.0
+  },
+  "COMMENT": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.811,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "OU": {
+    "frames": 32,
+    "pose": 1.0,
+    "left": 0.625,
+    "right": 0.531,
+    "any_hand": 0.812,
+    "face": 1.0
+  },
+  "QUAND": {
+    "frames": 35,
+    "pose": 1.0,
+    "left": 0.743,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "QUI": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.351,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "QUOI": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.865,
+    "right": 0.811,
+    "any_hand": 0.919,
+    "face": 1.0
+  },
+  "POURQUOI": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.947,
+    "right": 0.974,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "COMBIEN": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.789,
+    "right": 0.974,
+    "any_hand": 0.974,
+    "face": 1.0
+  },
+  "MOI": {
+    "frames": 14,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "TOI": {
+    "frames": 12,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "IL-ELLE": {
+    "frames": 30,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "NOUS": {
+    "frames": 14,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.857,
+    "any_hand": 0.857,
+    "face": 1.0
+  },
+  "VOUS": {
+    "frames": 15,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "EUX": {
+    "frames": 14,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "MON": {
+    "frames": 22,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.773,
+    "any_hand": 0.773,
+    "face": 1.0
+  },
+  "TON": {
+    "frames": 23,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.522,
+    "any_hand": 0.522,
+    "face": 1.0
+  },
+  "PRENOM": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.65,
+    "right": 0.7,
+    "any_hand": 0.7,
+    "face": 1.0
+  },
+  "HOMME": {
+    "frames": 36,
+    "pose": 1.0,
+    "left": 0.333,
+    "right": 0.889,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "FEMME": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.769,
+    "right": 0.769,
+    "any_hand": 0.974,
+    "face": 1.0
+  },
+  "GARCON": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.184,
+    "right": 0.605,
+    "any_hand": 0.658,
+    "face": 1.0
+  },
+  "AMI": {
+    "frames": 29,
+    "pose": 1.0,
+    "left": 0.517,
+    "right": 0.69,
+    "any_hand": 0.724,
+    "face": 1.0
+  },
+  "VOISIN": {
+    "frames": 33,
+    "pose": 1.0,
+    "left": 0.576,
+    "right": 0.576,
+    "any_hand": 0.576,
+    "face": 1.0
+  },
+  "MONSIEUR": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.211,
+    "right": 0.895,
+    "any_hand": 0.921,
+    "face": 1.0
+  },
+  "MADAME": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.211,
+    "right": 0.868,
+    "any_hand": 0.868,
+    "face": 1.0
+  },
+  "JEUNE": {
+    "frames": 26,
+    "pose": 1.0,
+    "left": 0.346,
+    "right": 0.346,
+    "any_hand": 0.346,
+    "face": 1.0
+  },
+  "TOUT-LE-MONDE": {
+    "frames": 19,
+    "pose": 1.0,
+    "left": 0.053,
+    "right": 0.842,
+    "any_hand": 0.842,
+    "face": 1.0
+  },
+  "SOURD": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.243,
+    "right": 0.838,
+    "any_hand": 0.838,
+    "face": 1.0
+  },
+  "ENTENDANT": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.108,
+    "right": 0.757,
+    "any_hand": 0.784,
+    "face": 1.0
+  },
+  "MALENTENDANT": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.341,
+    "right": 0.78,
+    "any_hand": 0.805,
+    "face": 1.0
+  },
+  "LSF": {
+    "frames": 54,
+    "pose": 1.0,
+    "left": 0.148,
+    "right": 0.87,
+    "any_hand": 0.907,
+    "face": 1.0
+  },
+  "LANGUE": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.9,
+    "right": 0.95,
+    "any_hand": 0.975,
+    "face": 1.0
+  },
+  "FRANCAIS": {
+    "frames": 42,
+    "pose": 1.0,
+    "left": 0.952,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "SIGNE": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.875,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "COMMUNIQUER": {
+    "frames": 49,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.98,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "APPRENDRE": {
+    "frames": 34,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.971,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "COMPRENDRE": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.919,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "FAMILLE": {
+    "frames": 26,
+    "pose": 1.0,
+    "left": 0.346,
+    "right": 0.385,
+    "any_hand": 0.423,
+    "face": 1.0
+  },
+  "MAMAN": {
+    "frames": 21,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "PAPA": {
+    "frames": 23,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.565,
+    "any_hand": 0.565,
+    "face": 1.0
+  },
+  "PARENT": {
+    "frames": 30,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "FRERE": {
+    "frames": 26,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "SOEUR": {
+    "frames": 22,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "ENFANT": {
+    "frames": 26,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "BEBE": {
+    "frames": 28,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.5,
+    "any_hand": 0.5,
+    "face": 1.0
+  },
+  "FILS": {
+    "frames": 22,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "FILLE": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.605,
+    "right": 0.842,
+    "any_hand": 0.842,
+    "face": 1.0
+  },
+  "GRAND-MERE": {
+    "frames": 32,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "GRAND-PERE": {
+    "frames": 34,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "ONCLE": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.707,
+    "right": 0.732,
+    "any_hand": 0.732,
+    "face": 1.0
+  },
+  "TANTE": {
+    "frames": 22,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "COUSIN": {
+    "frames": 27,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "MARIER": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.707,
+    "right": 0.585,
+    "any_hand": 0.707,
+    "face": 1.0
+  },
+  "CONTENT": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.763,
+    "right": 0.763,
+    "any_hand": 0.895,
+    "face": 1.0
+  },
+  "PAS-CONTENT": {
+    "frames": 36,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.722,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "TRISTE": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.976,
+    "right": 0.78,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "PEUR": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.949,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "FATIGUE": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.707,
+    "right": 0.659,
+    "any_hand": 0.732,
+    "face": 1.0
+  },
+  "MALADE": {
+    "frames": 34,
+    "pose": 1.0,
+    "left": 0.471,
+    "right": 0.559,
+    "any_hand": 0.559,
+    "face": 1.0
+  },
+  "FIER": {
+    "frames": 71,
+    "pose": 1.0,
+    "left": 0.704,
+    "right": 0.972,
+    "any_hand": 0.986,
+    "face": 1.0
+  },
+  "RIRE": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.7,
+    "right": 0.8,
+    "any_hand": 0.875,
+    "face": 1.0
+  },
+  "PLEURER": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.649,
+    "right": 0.919,
+    "any_hand": 0.946,
+    "face": 1.0
+  },
+  "J-AIME": {
+    "frames": 36,
+    "pose": 1.0,
+    "left": 0.194,
+    "right": 0.833,
+    "any_hand": 0.833,
+    "face": 1.0
+  },
+  "JE-N-AIME-PAS": {
+    "frames": 42,
+    "pose": 1.0,
+    "left": 0.786,
+    "right": 0.952,
+    "any_hand": 0.976,
+    "face": 1.0
+  },
+  "ADORER": {
+    "frames": 28,
+    "pose": 1.0,
+    "left": 0.75,
+    "right": 0.714,
+    "any_hand": 0.75,
+    "face": 1.0
+  },
+  "AMOUR": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.684,
+    "right": 0.789,
+    "any_hand": 0.868,
+    "face": 1.0
+  },
+  "BEAU": {
+    "frames": 26,
+    "pose": 1.0,
+    "left": 0.385,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "GRAND": {
+    "frames": 23,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.565,
+    "any_hand": 0.565,
+    "face": 1.0
+  },
+  "PETIT": {
+    "frames": 28,
+    "pose": 1.0,
+    "left": 0.393,
+    "right": 0.464,
+    "any_hand": 0.536,
+    "face": 1.0
+  },
+  "GENTIL": {
+    "frames": 27,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.926,
+    "any_hand": 0.926,
+    "face": 1.0
+  },
+  "MECHANT": {
+    "frames": 28,
+    "pose": 1.0,
+    "left": 0.536,
+    "right": 0.607,
+    "any_hand": 0.607,
+    "face": 1.0
+  },
+  "SYMPATHIQUE": {
+    "frames": 35,
+    "pose": 1.0,
+    "left": 0.086,
+    "right": 0.657,
+    "any_hand": 0.657,
+    "face": 1.0
+  },
+  "BON": {
+    "frames": 30,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "MAUVAIS": {
+    "frames": 28,
+    "pose": 1.0,
+    "left": 0.5,
+    "right": 0.464,
+    "any_hand": 0.5,
+    "face": 1.0
+  },
+  "BIEN": {
+    "frames": 49,
+    "pose": 1.0,
+    "left": 0.898,
+    "right": 0.776,
+    "any_hand": 0.959,
+    "face": 1.0
+  },
+  "DIFFERENT": {
+    "frames": 34,
+    "pose": 1.0,
+    "left": 0.912,
+    "right": 0.941,
+    "any_hand": 0.941,
+    "face": 1.0
+  },
+  "PAREIL": {
+    "frames": 36,
+    "pose": 1.0,
+    "left": 0.861,
+    "right": 0.806,
+    "any_hand": 0.889,
+    "face": 1.0
+  },
+  "IL-FAIT-BEAU": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.585,
+    "any_hand": 0.585,
+    "face": 1.0
+  },
+  "IL-PLEUT": {
+    "frames": 35,
+    "pose": 1.0,
+    "left": 0.457,
+    "right": 0.571,
+    "any_hand": 0.571,
+    "face": 1.0
+  },
+  "IL-NEIGE": {
+    "frames": 35,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "IL-Y-A-DU-VENT": {
+    "frames": 35,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "CHAUD": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.925,
+    "any_hand": 0.925,
+    "face": 1.0
+  },
+  "FROID": {
+    "frames": 35,
+    "pose": 1.0,
+    "left": 0.829,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "SOLEIL": {
+    "frames": 45,
+    "pose": 1.0,
+    "left": 0.356,
+    "right": 0.778,
+    "any_hand": 0.822,
+    "face": 1.0
+  },
+  "HIVER": {
+    "frames": 25,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.88,
+    "any_hand": 0.88,
+    "face": 1.0
+  },
+  "ETE": {
+    "frames": 27,
+    "pose": 1.0,
+    "left": 0.333,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "PRINTEMPS": {
+    "frames": 29,
+    "pose": 1.0,
+    "left": 0.966,
+    "right": 0.966,
+    "any_hand": 0.966,
+    "face": 1.0
+  },
+  "AUJOURD-HUI": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.35,
+    "right": 0.8,
+    "any_hand": 0.8,
+    "face": 1.0
+  },
+  "HIER": {
+    "frames": 33,
+    "pose": 1.0,
+    "left": 0.455,
+    "right": 0.758,
+    "any_hand": 0.818,
+    "face": 1.0
+  },
+  "DEMAIN": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.974,
+    "any_hand": 0.974,
+    "face": 1.0
+  },
+  "MAINTENANT": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.447,
+    "right": 0.895,
+    "any_hand": 0.921,
+    "face": 1.0
+  },
+  "MATIN": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.359,
+    "right": 0.718,
+    "any_hand": 0.718,
+    "face": 1.0
+  },
+  "MIDI": {
+    "frames": 49,
+    "pose": 1.0,
+    "left": 0.143,
+    "right": 0.571,
+    "any_hand": 0.571,
+    "face": 1.0
+  },
+  "APRES-MIDI": {
+    "frames": 49,
+    "pose": 1.0,
+    "left": 0.837,
+    "right": 0.796,
+    "any_hand": 0.939,
+    "face": 1.0
+  },
+  "SOIR": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.649,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "WEEK-END": {
+    "frames": 36,
+    "pose": 1.0,
+    "left": 0.639,
+    "right": 0.583,
+    "any_hand": 0.639,
+    "face": 1.0
+  },
+  "AVANT": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.538,
+    "any_hand": 0.538,
+    "face": 1.0
+  },
+  "APRES": {
+    "frames": 34,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.824,
+    "any_hand": 0.824,
+    "face": 1.0
+  },
+  "TOT": {
+    "frames": 31,
+    "pose": 1.0,
+    "left": 0.839,
+    "right": 0.871,
+    "any_hand": 0.903,
+    "face": 1.0
+  },
+  "TARD": {
+    "frames": 36,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "TOUJOURS": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.825,
+    "right": 0.775,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "JAMAIS": {
+    "frames": 69,
+    "pose": 1.0,
+    "left": 0.971,
+    "right": 0.986,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "SOUVENT": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.946,
+    "right": 0.919,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "ANNIVERSAIRE": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.805,
+    "right": 0.805,
+    "any_hand": 0.829,
+    "face": 1.0
+  },
+  "VACANCES": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.459,
+    "right": 0.514,
+    "any_hand": 0.514,
+    "face": 1.0
+  },
+  "RETARD": {
+    "frames": 32,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "MAISON": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.919,
+    "right": 0.865,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "VILLE": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.974,
+    "right": 0.872,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "ECOLE": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.949,
+    "right": 0.872,
+    "any_hand": 0.974,
+    "face": 1.0
+  },
+  "BUREAU": {
+    "frames": 52,
+    "pose": 1.0,
+    "left": 0.558,
+    "right": 0.865,
+    "any_hand": 0.923,
+    "face": 1.0
+  },
+  "HOPITAL": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.757,
+    "right": 0.676,
+    "any_hand": 0.784,
+    "face": 1.0
+  },
+  "RESTAURANT": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "CINEMA": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.55,
+    "right": 0.725,
+    "any_hand": 0.725,
+    "face": 1.0
+  },
+  "GARE": {
+    "frames": 36,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.778,
+    "any_hand": 0.778,
+    "face": 1.0
+  },
+  "MER": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.875,
+    "right": 0.825,
+    "any_hand": 0.875,
+    "face": 1.0
+  },
+  "MONTAGNE": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.763,
+    "right": 0.763,
+    "any_hand": 0.789,
+    "face": 1.0
+  },
+  "PARIS": {
+    "frames": 91,
+    "pose": 1.0,
+    "left": 0.275,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "VOITURE": {
+    "frames": 43,
+    "pose": 1.0,
+    "left": 0.674,
+    "right": 0.977,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "TRAIN": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 0.316,
+    "right": 0.974,
+    "any_hand": 0.974,
+    "face": 1.0
+  },
+  "BUS": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "AVION": {
+    "frames": 42,
+    "pose": 1.0,
+    "left": 0.524,
+    "right": 0.952,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "VELO": {
+    "frames": 52,
+    "pose": 1.0,
+    "left": 0.904,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "TRAVAILLER": {
+    "frames": 33,
+    "pose": 1.0,
+    "left": 0.909,
+    "right": 0.848,
+    "any_hand": 0.97,
+    "face": 1.0
+  },
+  "ELEVE": {
+    "frames": 55,
+    "pose": 1.0,
+    "left": 0.509,
+    "right": 0.709,
+    "any_hand": 0.891,
+    "face": 1.0
+  },
+  "PROFESSEUR": {
+    "frames": 54,
+    "pose": 1.0,
+    "left": 0.296,
+    "right": 0.815,
+    "any_hand": 0.833,
+    "face": 1.0
+  },
+  "STAGE": {
+    "frames": 36,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.972,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "DIPLOME": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.872,
+    "right": 0.846,
+    "any_hand": 0.872,
+    "face": 1.0
+  },
+  "MEDECIN": {
+    "frames": 46,
+    "pose": 1.0,
+    "left": 0.739,
+    "right": 0.957,
+    "any_hand": 0.957,
+    "face": 1.0
+  },
+  "JOUER": {
+    "frames": 45,
+    "pose": 1.0,
+    "left": 0.889,
+    "right": 0.978,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "DANSER": {
+    "frames": 43,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "NAGER": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.854,
+    "right": 0.878,
+    "any_hand": 0.951,
+    "face": 1.0
+  },
+  "FOOT": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.59,
+    "right": 0.718,
+    "any_hand": 0.821,
+    "face": 1.0
+  },
+  "FILM": {
+    "frames": 37,
+    "pose": 1.0,
+    "left": 0.432,
+    "right": 0.649,
+    "any_hand": 0.649,
+    "face": 1.0
+  },
+  "PHOTO": {
+    "frames": 32,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "LIVRE": {
+    "frames": 32,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "FETE": {
+    "frames": 28,
+    "pose": 1.0,
+    "left": 0.643,
+    "right": 0.714,
+    "any_hand": 0.714,
+    "face": 1.0
+  },
+  "MANGER": {
+    "frames": 27,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "BOIRE": {
+    "frames": 28,
+    "pose": 1.0,
+    "left": 0.643,
+    "right": 0.714,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "EAU": {
+    "frames": 44,
+    "pose": 1.0,
+    "left": 0.364,
+    "right": 0.955,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "CAFE": {
+    "frames": 49,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.959,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "PAIN": {
+    "frames": 36,
+    "pose": 1.0,
+    "left": 0.639,
+    "right": 0.806,
+    "any_hand": 0.806,
+    "face": 1.0
+  },
+  "GATEAU": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.974,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "PAYER": {
+    "frames": 32,
+    "pose": 1.0,
+    "left": 0.625,
+    "right": 0.656,
+    "any_hand": 0.656,
+    "face": 1.0
+  },
+  "ALLER": {
+    "frames": 28,
+    "pose": 1.0,
+    "left": 0.536,
+    "right": 0.607,
+    "any_hand": 0.607,
+    "face": 1.0
+  },
+  "VENIR": {
+    "frames": 34,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.529,
+    "any_hand": 0.529,
+    "face": 1.0
+  },
+  "PARTIR": {
+    "frames": 31,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.774,
+    "any_hand": 0.774,
+    "face": 1.0
+  },
+  "HABITER": {
+    "frames": 35,
+    "pose": 1.0,
+    "left": 0.971,
+    "right": 0.857,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "DORMIR": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.667,
+    "right": 0.795,
+    "any_hand": 0.795,
+    "face": 1.0
+  },
+  "REGARDER": {
+    "frames": 29,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.621,
+    "any_hand": 0.621,
+    "face": 1.0
+  },
+  "DIRE": {
+    "frames": 31,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.645,
+    "any_hand": 0.645,
+    "face": 1.0
+  },
+  "DEMANDER": {
+    "frames": 30,
+    "pose": 1.0,
+    "left": 0.6,
+    "right": 0.533,
+    "any_hand": 0.6,
+    "face": 1.0
+  },
+  "ATTENDRE": {
+    "frames": 28,
+    "pose": 1.0,
+    "left": 0.679,
+    "right": 0.714,
+    "any_hand": 0.714,
+    "face": 1.0
+  },
+  "CHERCHER": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.974,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "DONNER": {
+    "frames": 42,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.762,
+    "any_hand": 0.762,
+    "face": 1.0
+  },
+  "ACHETER": {
+    "frames": 32,
+    "pose": 1.0,
+    "left": 0.719,
+    "right": 0.75,
+    "any_hand": 0.781,
+    "face": 1.0
+  },
+  "RENCONTRER": {
+    "frames": 34,
+    "pose": 1.0,
+    "left": 0.618,
+    "right": 0.588,
+    "any_hand": 0.618,
+    "face": 1.0
+  },
+  "INVITER": {
+    "frames": 39,
+    "pose": 1.0,
+    "left": 0.0,
+    "right": 0.667,
+    "any_hand": 0.667,
+    "face": 1.0
+  },
+  "ECRIRE": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.737,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "OUBLIER": {
+    "frames": 40,
+    "pose": 1.0,
+    "left": 0.575,
+    "right": 0.725,
+    "any_hand": 0.875,
+    "face": 1.0
+  },
+  "COMMENCER": {
+    "frames": 30,
+    "pose": 1.0,
+    "left": 0.7,
+    "right": 0.7,
+    "any_hand": 0.7,
+    "face": 1.0
+  },
+  "FINIR": {
+    "frames": 33,
+    "pose": 1.0,
+    "left": 0.879,
+    "right": 0.667,
+    "any_hand": 0.909,
+    "face": 1.0
+  },
+  "JE-VEUX": {
+    "frames": 32,
+    "pose": 1.0,
+    "left": 0.938,
+    "right": 0.75,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "JE-NE-VEUX-PAS": {
+    "frames": 41,
+    "pose": 1.0,
+    "left": 0.707,
+    "right": 0.951,
+    "any_hand": 0.976,
+    "face": 1.0
+  },
+  "JE-PEUX": {
+    "frames": 34,
+    "pose": 1.0,
+    "left": 0.912,
+    "right": 0.941,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "JE-NE-PEUX-PAS": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 1.0,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "J-AI": {
+    "frames": 33,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.97,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "JE-N-AI-PAS": {
+    "frames": 38,
+    "pose": 1.0,
+    "left": 1.0,
+    "right": 0.947,
+    "any_hand": 1.0,
+    "face": 1.0
+  },
+  "SOURCE-ALPHABET": {
+    "frames": 4574,
+    "pose": 1.0,
+    "left": 0.987,
+    "right": 0.989,
+    "any_hand": 0.994,
+    "face": 1.0
+  }
+}

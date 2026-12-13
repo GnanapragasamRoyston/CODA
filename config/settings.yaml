@@ -7,15 +7,72 @@ source:
   preferred_signer: jauvert   # un seul signeur pour la cohérence visuelle (SPEC § 2.1)
 
 video:
-  # Mesuré le 2026-12-08 sur quelques vidéos jauvert : 853x480. Le fps reste à mesurer.
-  expected_resolution: [853, 480]
+  # Mesuré le 2026-12-13 sur les 194 vidéos (reports/videos.json) : stockées en 640x480
+  # avec des pixels non carrés (853:640), donc affichées en 853x480 ; 14 images/s.
+  # L'extraction remet chaque image à la taille d'affichage avant MediaPipe.
+  stored_resolution: [640, 480]
+  display_resolution: [853, 480]
+  fps: 14
+  # Vidéo de l'alphabet et des chiffres (YouTube) : 1280x720, pixels carrés, 25 images/s.
 
-quality:                      # à calibrer en phase B
-  max_missing_hand_ratio: null
-  max_jump: null
-  min_duration_s: null
-  max_duration_s: null
+extract:
+  # Mode « vidéo » de MediaPipe (suivi d'une image à l'autre) : il trouve nettement plus
+  # de mains que le mode « image » sur nos vidéos (mesuré le 2026-12-13, ADR 004).
+  hand_confidence: 0.5
+  # Une main dont le poignet est à plus de cette distance du poignet du squelette est
+  # une fausse main (SPEC § 6.1). Unité : largeur d'épaules. À calibrer.
+  max_wrist_distance: 0.5
+  # Le visage est cherché sur un carré autour du nez, de côté = face_crop_scale fois
+  # l'écart entre les oreilles, agrandi à face_crop_size pixels (visage trop petit sinon).
+  face_crop_scale: 3.0
+  face_crop_size: 256
+  # Seconde passe pour une main manquée : carré de côté recover_crop_scale largeurs
+  # d'épaules autour du poignet du squelette, agrandi, seuil de confiance plus bas.
+  # Mesuré sur 6 signes : 47 des 81 mains manquées (poignet levé) retrouvées.
+  recover_confidence: 0.3
+  recover_crop_scale: 1.5
+
+clean:
+  # Ligne de repos, en largeurs d'épaules sous le milieu des épaules (y vers le bas).
+  # Mesuré le 2026-12-13 sur 179 signes : bras au repos vers 1,45-1,57 ; pendant le signe,
+  # le poignet le plus haut reste au-dessus de 0,48 pour 95 % des signes. 1,2 sépare les
+  # deux : on ne coupe que les images où les deux poignets sont vraiment au repos.
+  rest_y: 1.2
+  margin_frames: 1          # une image de repos gardée de chaque côté
+  max_gap_s: 0.15           # trou de main comblé s'il dure au plus 0,15 s (2 images à 14/s)
+
+alphabet:
+  # Parties de la vidéo (secondes), repérées sur des planches d'images le 2026-12-13.
+  letters_s: [0.0, 56.5]    # A à Z
+  numbers_s: [56.5, 73.0]   # 0 à 10 (la suite de la vidéo n'est pas utilisée)
+  # Poignet au-dessus de cette hauteur (sous les épaules, en largeurs d'épaules) = main
+  # levée, comme pour le nettoyage des signes.
+  rest_y: 1.2
+  # Plus de morceaux que de lettres (26) et de chiffres (11) : un découpage automatique
+  # exact se trompait de place (ADR 004). Chaque lettre tombe ainsi entière dans au moins
+  # un morceau, et Royston étiquette les morceaux sur la page alphabet.html.
+  letters_pieces: 45
+  numbers_pieces: 18
+  # Durée minimale d'un morceau. Sans elle, 11 morceaux sur 63 duraient moins de 0,25 s
+  # (simples transitions) et d'autres gardaient deux lettres (mesuré le 2026-12-13).
+  min_piece_s: 0.4
+
+quality:
+  # Calibré le 2026-12-13 sur 188 signes nettoyés (répartition dans l'ADR 004) :
+  # main la mieux suivie absente : médiane 7 %, 75e centile 21 %, maximum 50 %.
+  max_missing_hand_ratio: 0.25
+  # Vitesse du poignet, en largeurs d'épaules par seconde : maximum mesuré 8,9, sans
+  # valeur aberrante. Au-delà de 8 (environ 3 m/s), c'est probablement une erreur.
+  max_hand_speed: 8.0
+  # Durée après découpe du repos : de 1,1 s à 5,3 s mesurés.
+  min_duration_s: 0.7
+  max_duration_s: 4.0
+  # Visage trouvé sur 100 % des images de tous les signes mesurés.
+  max_missing_face_ratio: 0.2
 
 export:
-  target_fps: null            # à décider en phase B (rééchantillonnage sans inventer de mouvement)
+  # Décision de Royston (2026-12-13) : on garde la cadence d'origine (14 images/s pour
+  # les signes, 25 pour l'alphabet), sans rééchantillonner : le lecteur (phase D) fera
+  # les transitions. Rééchantillonner maintenant reviendrait à inventer des images.
+  target_fps: null
   decimals: 3

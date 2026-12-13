@@ -6,6 +6,8 @@
 # Données lourdes ou régénérables (SPEC § 11)
 data/raw/
 data/poses_raw/
+data/poses_clean/
+pipeline/models/
 *.task
 
 # Python

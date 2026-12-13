@@ -1,0 +1,795 @@
+{
+  "videos": 194,
+  "stored_resolutions": {
+    "640x480": 194
+  },
+  "display_resolutions": {
+    "853x480": 194
+  },
+  "fps": {
+    "14": 194
+  },
+  "duration_s": {
+    "min": 0.857,
+    "median": 2.643,
+    "max": 6.5
+  },
+  "per_video": {
+    "A-BIENTOT": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "A-TOUT-A-L-HEURE": {
+      "frames": 44,
+      "duration_s": 3.143
+    },
+    "ACHETER": {
+      "frames": 32,
+      "duration_s": 2.286
+    },
+    "ADORER": {
+      "frames": 28,
+      "duration_s": 2.0
+    },
+    "ALLER": {
+      "frames": 28,
+      "duration_s": 2.0
+    },
+    "AMI": {
+      "frames": 29,
+      "duration_s": 2.071
+    },
+    "AMOUR": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "ANNIVERSAIRE": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "APPRENDRE": {
+      "frames": 34,
+      "duration_s": 2.429
+    },
+    "APRES": {
+      "frames": 34,
+      "duration_s": 2.429
+    },
+    "APRES-MIDI": {
+      "frames": 49,
+      "duration_s": 3.5
+    },
+    "ATTENDRE": {
+      "frames": 28,
+      "duration_s": 2.0
+    },
+    "ATTENTION": {
+      "frames": 49,
+      "duration_s": 3.5
+    },
+    "AU-REVOIR": {
+      "frames": 48,
+      "duration_s": 3.429
+    },
+    "AUJOURD-HUI": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "AVANT": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "AVION": {
+      "frames": 42,
+      "duration_s": 3.0
+    },
+    "BEAU": {
+      "frames": 26,
+      "duration_s": 1.857
+    },
+    "BEBE": {
+      "frames": 28,
+      "duration_s": 2.0
+    },
+    "BIEN": {
+      "frames": 49,
+      "duration_s": 3.5
+    },
+    "BOIRE": {
+      "frames": 28,
+      "duration_s": 2.0
+    },
+    "BON": {
+      "frames": 30,
+      "duration_s": 2.143
+    },
+    "BON-APPETIT": {
+      "frames": 35,
+      "duration_s": 2.5
+    },
+    "BONJOUR": {
+      "frames": 35,
+      "duration_s": 2.5
+    },
+    "BONNE-JOURNEE": {
+      "frames": 50,
+      "duration_s": 3.571
+    },
+    "BONNE-SOIREE": {
+      "frames": 42,
+      "duration_s": 3.0
+    },
+    "BONSOIR": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "BUREAU": {
+      "frames": 52,
+      "duration_s": 3.714
+    },
+    "BUS": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "CA-VA": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "CAFE": {
+      "frames": 49,
+      "duration_s": 3.5
+    },
+    "CHAUD": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "CHERCHER": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "CINEMA": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "COMBIEN": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "COMMENCER": {
+      "frames": 30,
+      "duration_s": 2.143
+    },
+    "COMMENT": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "COMMUNIQUER": {
+      "frames": 49,
+      "duration_s": 3.5
+    },
+    "COMPRENDRE": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "COMPRIS": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "CONTENT": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "COUSIN": {
+      "frames": 27,
+      "duration_s": 1.929
+    },
+    "DANSER": {
+      "frames": 43,
+      "duration_s": 3.071
+    },
+    "DE-RIEN": {
+      "frames": 43,
+      "duration_s": 3.071
+    },
+    "DEMAIN": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "DEMANDER": {
+      "frames": 30,
+      "duration_s": 2.143
+    },
+    "DIFFERENT": {
+      "frames": 34,
+      "duration_s": 2.429
+    },
+    "DIPLOME": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "DIRE": {
+      "frames": 31,
+      "duration_s": 2.214
+    },
+    "DOMMAGE": {
+      "frames": 42,
+      "duration_s": 3.0
+    },
+    "DONNER": {
+      "frames": 42,
+      "duration_s": 3.0
+    },
+    "DORMIR": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "EAU": {
+      "frames": 44,
+      "duration_s": 3.143
+    },
+    "ECOLE": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "ECRIRE": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "ELEVE": {
+      "frames": 55,
+      "duration_s": 3.929
+    },
+    "ENFANT": {
+      "frames": 26,
+      "duration_s": 1.857
+    },
+    "ENTENDANT": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "ETE": {
+      "frames": 27,
+      "duration_s": 1.929
+    },
+    "EUX": {
+      "frames": 14,
+      "duration_s": 1.0
+    },
+    "FAMILLE": {
+      "frames": 26,
+      "duration_s": 1.857
+    },
+    "FATIGUE": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "FEMME": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "FETE": {
+      "frames": 28,
+      "duration_s": 2.0
+    },
+    "FIER": {
+      "frames": 71,
+      "duration_s": 5.071
+    },
+    "FILLE": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "FILM": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "FILS": {
+      "frames": 22,
+      "duration_s": 1.571
+    },
+    "FINIR": {
+      "frames": 33,
+      "duration_s": 2.357
+    },
+    "FOOT": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "FRANCAIS": {
+      "frames": 42,
+      "duration_s": 3.0
+    },
+    "FRERE": {
+      "frames": 26,
+      "duration_s": 1.857
+    },
+    "FROID": {
+      "frames": 35,
+      "duration_s": 2.5
+    },
+    "GARCON": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "GARE": {
+      "frames": 36,
+      "duration_s": 2.571
+    },
+    "GATEAU": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "GENTIL": {
+      "frames": 27,
+      "duration_s": 1.929
+    },
+    "GRAND": {
+      "frames": 23,
+      "duration_s": 1.643
+    },
+    "GRAND-MERE": {
+      "frames": 32,
+      "duration_s": 2.286
+    },
+    "GRAND-PERE": {
+      "frames": 34,
+      "duration_s": 2.429
+    },
+    "HABITER": {
+      "frames": 35,
+      "duration_s": 2.5
+    },
+    "HIER": {
+      "frames": 33,
+      "duration_s": 2.357
+    },
+    "HIVER": {
+      "frames": 25,
+      "duration_s": 1.786
+    },
+    "HOMME": {
+      "frames": 36,
+      "duration_s": 2.571
+    },
+    "HOPITAL": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "IL-ELLE": {
+      "frames": 30,
+      "duration_s": 2.143
+    },
+    "IL-FAIT-BEAU": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "IL-NEIGE": {
+      "frames": 35,
+      "duration_s": 2.5
+    },
+    "IL-PLEUT": {
+      "frames": 35,
+      "duration_s": 2.5
+    },
+    "IL-Y-A-DU-VENT": {
+      "frames": 35,
+      "duration_s": 2.5
+    },
+    "INVITER": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "J-AI": {
+      "frames": 33,
+      "duration_s": 2.357
+    },
+    "J-AIME": {
+      "frames": 36,
+      "duration_s": 2.571
+    },
+    "JAMAIS": {
+      "frames": 69,
+      "duration_s": 4.929
+    },
+    "JE-CONNAIS": {
+      "frames": 34,
+      "duration_s": 2.429
+    },
+    "JE-CROIS": {
+      "frames": 33,
+      "duration_s": 2.357
+    },
+    "JE-N-AI-PAS": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "JE-N-AIME-PAS": {
+      "frames": 42,
+      "duration_s": 3.0
+    },
+    "JE-NE-CONNAIS-PAS": {
+      "frames": 42,
+      "duration_s": 3.0
+    },
+    "JE-NE-PEUX-PAS": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "JE-NE-SAIS-PAS": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "JE-NE-VEUX-PAS": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "JE-PEUX": {
+      "frames": 34,
+      "duration_s": 2.429
+    },
+    "JE-SAIS": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "JE-SUIS-D-ACCORD": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "JE-VEUX": {
+      "frames": 32,
+      "duration_s": 2.286
+    },
+    "JEUNE": {
+      "frames": 26,
+      "duration_s": 1.857
+    },
+    "JOUER": {
+      "frames": 45,
+      "duration_s": 3.214
+    },
+    "LANGUE": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "LIVRE": {
+      "frames": 32,
+      "duration_s": 2.286
+    },
+    "LSF": {
+      "frames": 54,
+      "duration_s": 3.857
+    },
+    "MADAME": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "MAINTENANT": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "MAISON": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "MALADE": {
+      "frames": 34,
+      "duration_s": 2.429
+    },
+    "MALENTENDANT": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "MAMAN": {
+      "frames": 21,
+      "duration_s": 1.5
+    },
+    "MANGER": {
+      "frames": 27,
+      "duration_s": 1.929
+    },
+    "MARIER": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "MATIN": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "MAUVAIS": {
+      "frames": 28,
+      "duration_s": 2.0
+    },
+    "MECHANT": {
+      "frames": 28,
+      "duration_s": 2.0
+    },
+    "MEDECIN": {
+      "frames": 46,
+      "duration_s": 3.286
+    },
+    "MER": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "MERCI": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "MIDI": {
+      "frames": 49,
+      "duration_s": 3.5
+    },
+    "MOI": {
+      "frames": 14,
+      "duration_s": 1.0
+    },
+    "MON": {
+      "frames": 22,
+      "duration_s": 1.571
+    },
+    "MONSIEUR": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "MONTAGNE": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "NAGER": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "NON": {
+      "frames": 58,
+      "duration_s": 4.143
+    },
+    "NON-MERCI": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "NOUS": {
+      "frames": 14,
+      "duration_s": 1.0
+    },
+    "ONCLE": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "OU": {
+      "frames": 32,
+      "duration_s": 2.286
+    },
+    "OUBLIER": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "OUI": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "PAIN": {
+      "frames": 36,
+      "duration_s": 2.571
+    },
+    "PAPA": {
+      "frames": 23,
+      "duration_s": 1.643
+    },
+    "PARDON": {
+      "frames": 48,
+      "duration_s": 3.429
+    },
+    "PAREIL": {
+      "frames": 36,
+      "duration_s": 2.571
+    },
+    "PARENT": {
+      "frames": 30,
+      "duration_s": 2.143
+    },
+    "PARIS": {
+      "frames": 91,
+      "duration_s": 6.5
+    },
+    "PARTIR": {
+      "frames": 31,
+      "duration_s": 2.214
+    },
+    "PAS-COMPRIS": {
+      "frames": 56,
+      "duration_s": 4.0
+    },
+    "PAS-CONTENT": {
+      "frames": 36,
+      "duration_s": 2.571
+    },
+    "PAS-D-ACCORD": {
+      "frames": 45,
+      "duration_s": 3.214
+    },
+    "PAS-GRAVE": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "PAYER": {
+      "frames": 32,
+      "duration_s": 2.286
+    },
+    "PETIT": {
+      "frames": 28,
+      "duration_s": 2.0
+    },
+    "PEUR": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "PHOTO": {
+      "frames": 32,
+      "duration_s": 2.286
+    },
+    "PLEURER": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "POURQUOI": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "PRENOM": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "PRINTEMPS": {
+      "frames": 29,
+      "duration_s": 2.071
+    },
+    "PROFESSEUR": {
+      "frames": 54,
+      "duration_s": 3.857
+    },
+    "QUAND": {
+      "frames": 35,
+      "duration_s": 2.5
+    },
+    "QUI": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "QUOI": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "REGARDER": {
+      "frames": 29,
+      "duration_s": 2.071
+    },
+    "RENCONTRER": {
+      "frames": 34,
+      "duration_s": 2.429
+    },
+    "RESTAURANT": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "RETARD": {
+      "frames": 32,
+      "duration_s": 2.286
+    },
+    "RIRE": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "S-IL-VOUS-PLAIT": {
+      "frames": 45,
+      "duration_s": 3.214
+    },
+    "SIGNE": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "SOEUR": {
+      "frames": 22,
+      "duration_s": 1.571
+    },
+    "SOIR": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "SOLEIL": {
+      "frames": 45,
+      "duration_s": 3.214
+    },
+    "SOURD": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "SOUVENT": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "STAGE": {
+      "frames": 36,
+      "duration_s": 2.571
+    },
+    "SUPER": {
+      "frames": 31,
+      "duration_s": 2.214
+    },
+    "SYMPATHIQUE": {
+      "frames": 35,
+      "duration_s": 2.5
+    },
+    "TANTE": {
+      "frames": 22,
+      "duration_s": 1.571
+    },
+    "TARD": {
+      "frames": 36,
+      "duration_s": 2.571
+    },
+    "TOI": {
+      "frames": 12,
+      "duration_s": 0.857
+    },
+    "TON": {
+      "frames": 23,
+      "duration_s": 1.643
+    },
+    "TOT": {
+      "frames": 31,
+      "duration_s": 2.214
+    },
+    "TOUJOURS": {
+      "frames": 40,
+      "duration_s": 2.857
+    },
+    "TOUT-LE-MONDE": {
+      "frames": 19,
+      "duration_s": 1.357
+    },
+    "TRAIN": {
+      "frames": 38,
+      "duration_s": 2.714
+    },
+    "TRAVAILLER": {
+      "frames": 33,
+      "duration_s": 2.357
+    },
+    "TRISTE": {
+      "frames": 41,
+      "duration_s": 2.929
+    },
+    "VACANCES": {
+      "frames": 37,
+      "duration_s": 2.643
+    },
+    "VELO": {
+      "frames": 52,
+      "duration_s": 3.714
+    },
+    "VENIR": {
+      "frames": 34,
+      "duration_s": 2.429
+    },
+    "VILLE": {
+      "frames": 39,
+      "duration_s": 2.786
+    },
+    "VOISIN": {
+      "frames": 33,
+      "duration_s": 2.357
+    },
+    "VOITURE": {
+      "frames": 43,
+      "duration_s": 3.071
+    },
+    "VOUS": {
+      "frames": 15,
+      "duration_s": 1.071
+    },
+    "WEEK-END": {
+      "frames": 36,
+      "duration_s": 2.571
+    }
+  }
+}

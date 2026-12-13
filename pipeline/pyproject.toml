@@ -3,10 +3,16 @@ name = "coda-pipeline"
 version = "0.1.0"
 description = "CODA : extraction et préparation des signes LSF (pipeline hors ligne)"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "numpy>=2.4.6",
+    "pyyaml>=6.0.4",
+]
 
 [dependency-groups]
 dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.8"]
+extract = [
+    "mediapipe>=1.4.0",
+]
 
 [build-system]
 requires = ["hatchling"]

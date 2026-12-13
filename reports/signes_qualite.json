@@ -1,0 +1,2193 @@
+{
+  "thresholds": {
+    "max_missing_hand_ratio": 0.25,
+    "max_hand_speed": 8.0,
+    "min_duration_s": 0.7,
+    "max_duration_s": 4.0,
+    "max_missing_face_ratio": 0.2
+  },
+  "signs_total": 194,
+  "signs_with_alerts": 22,
+  "review_order": [
+    "MAUVAIS",
+    "FAMILLE",
+    "MALADE",
+    "IL-PLEUT",
+    "GARCON",
+    "MIDI",
+    "WEEK-END",
+    "FILM",
+    "SYMPATHIQUE",
+    "A-BIENTOT",
+    "AMI",
+    "JEUNE",
+    "FETE",
+    "PETIT",
+    "GRAND",
+    "RIRE",
+    "FIER",
+    "JAMAIS",
+    "JE-CROIS",
+    "JE-PEUX",
+    "PARIS",
+    "PAS-COMPRIS",
+    "ENTENDANT",
+    "GARE",
+    "BONNE-JOURNEE",
+    "PAS-GRAVE",
+    "MONTAGNE",
+    "SOLEIL",
+    "ANNIVERSAIRE",
+    "MON",
+    "AUJOURD-HUI",
+    "HOPITAL",
+    "SOURD",
+    "ELEVE",
+    "MALENTENDANT",
+    "TON",
+    "VENIR",
+    "PAREIL",
+    "BUREAU",
+    "PAPA",
+    "DIPLOME",
+    "BEBE",
+    "MER",
+    "HIVER",
+    "FILLE",
+    "ATTENTION",
+    "TOT",
+    "VACANCES",
+    "S-IL-VOUS-PLAIT",
+    "ADORER",
+    "MADAME",
+    "LSF",
+    "IL-FAIT-BEAU",
+    "HIER",
+    "TOUJOURS",
+    "DONNER",
+    "ALLER",
+    "MECHANT",
+    "DEMANDER",
+    "MONSIEUR",
+    "REGARDER",
+    "VOISIN",
+    "ATTENDRE",
+    "DIRE",
+    "COMMENCER",
+    "PAYER",
+    "RENCONTRER",
+    "PARTIR",
+    "ACHETER",
+    "GENTIL",
+    "INVITER",
+    "ONCLE",
+    "A-TOUT-A-L-HEURE",
+    "AMOUR",
+    "APPRENDRE",
+    "APRES",
+    "APRES-MIDI",
+    "AU-REVOIR",
+    "AVANT",
+    "AVION",
+    "BEAU",
+    "BIEN",
+    "BOIRE",
+    "BON",
+    "BON-APPETIT",
+    "BONJOUR",
+    "BONNE-SOIREE",
+    "BONSOIR",
+    "BUS",
+    "CA-VA",
+    "CAFE",
+    "CHAUD",
+    "CHERCHER",
+    "CINEMA",
+    "COMBIEN",
+    "COMMENT",
+    "COMMUNIQUER",
+    "COMPRENDRE",
+    "COMPRIS",
+    "CONTENT",
+    "COUSIN",
+    "DANSER",
+    "DE-RIEN",
+    "DEMAIN",
+    "DIFFERENT",
+    "DOMMAGE",
+    "DORMIR",
+    "EAU",
+    "ECOLE",
+    "ECRIRE",
+    "ENFANT",
+    "ETE",
+    "EUX",
+    "FATIGUE",
+    "FEMME",
+    "FILS",
+    "FINIR",
+    "FOOT",
+    "FRANCAIS",
+    "FRERE",
+    "FROID",
+    "GATEAU",
+    "GRAND-MERE",
+    "GRAND-PERE",
+    "HABITER",
+    "HOMME",
+    "IL-ELLE",
+    "IL-NEIGE",
+    "IL-Y-A-DU-VENT",
+    "J-AI",
+    "J-AIME",
+    "JE-CONNAIS",
+    "JE-N-AI-PAS",
+    "JE-N-AIME-PAS",
+    "JE-NE-CONNAIS-PAS",
+    "JE-NE-PEUX-PAS",
+    "JE-NE-SAIS-PAS",
+    "JE-NE-VEUX-PAS",
+    "JE-SAIS",
+    "JE-SUIS-D-ACCORD",
+    "JE-VEUX",
+    "JOUER",
+    "LANGUE",
+    "LIVRE",
+    "MAINTENANT",
+    "MAISON",
+    "MAMAN",
+    "MANGER",
+    "MARIER",
+    "MATIN",
+    "MEDECIN",
+    "MERCI",
+    "MOI",
+    "NAGER",
+    "NON",
+    "NON-MERCI",
+    "NOUS",
+    "OU",
+    "OUBLIER",
+    "OUI",
+    "PAIN",
+    "PARDON",
+    "PARENT",
+    "PAS-CONTENT",
+    "PAS-D-ACCORD",
+    "PEUR",
+    "PHOTO",
+    "PLEURER",
+    "POURQUOI",
+    "PRENOM",
+    "PRINTEMPS",
+    "PROFESSEUR",
+    "QUAND",
+    "QUI",
+    "QUOI",
+    "RESTAURANT",
+    "RETARD",
+    "SIGNE",
+    "SOEUR",
+    "SOIR",
+    "SOUVENT",
+    "STAGE",
+    "SUPER",
+    "TANTE",
+    "TARD",
+    "TOI",
+    "TOUT-LE-MONDE",
+    "TRAIN",
+    "TRAVAILLER",
+    "TRISTE",
+    "VELO",
+    "VILLE",
+    "VOITURE",
+    "VOUS"
+  ],
+  "signs": {
+    "A-BIENTOT": {
+      "metrics": {
+        "frames": 38,
+        "duration_s": 2.714,
+        "missing_hand_ratio": 0.316,
+        "max_hand_speed": 3.325,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 32 % du temps"
+      ]
+    },
+    "A-TOUT-A-L-HEURE": {
+      "metrics": {
+        "frames": 23,
+        "duration_s": 1.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.134,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ACHETER": {
+      "metrics": {
+        "frames": 26,
+        "duration_s": 1.857,
+        "missing_hand_ratio": 0.038,
+        "max_hand_speed": 4.176,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ADORER": {
+      "metrics": {
+        "frames": 23,
+        "duration_s": 1.643,
+        "missing_hand_ratio": 0.087,
+        "max_hand_speed": 6.753,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ALLER": {
+      "metrics": {
+        "frames": 18,
+        "duration_s": 1.286,
+        "missing_hand_ratio": 0.056,
+        "max_hand_speed": 3.262,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "AMI": {
+      "metrics": {
+        "frames": 29,
+        "duration_s": 2.071,
+        "missing_hand_ratio": 0.31,
+        "max_hand_speed": 6.113,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 31 % du temps"
+      ]
+    },
+    "AMOUR": {
+      "metrics": {
+        "frames": 24,
+        "duration_s": 1.714,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.239,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ANNIVERSAIRE": {
+      "metrics": {
+        "frames": 41,
+        "duration_s": 2.929,
+        "missing_hand_ratio": 0.195,
+        "max_hand_speed": 4.742,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "APPRENDRE": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.249,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "APRES-MIDI": {
+      "metrics": {
+        "frames": 45,
+        "duration_s": 3.214,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.041,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "APRES": {
+      "metrics": {
+        "frames": 18,
+        "duration_s": 1.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.479,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ATTENDRE": {
+      "metrics": {
+        "frames": 21,
+        "duration_s": 1.5,
+        "missing_hand_ratio": 0.048,
+        "max_hand_speed": 3.76,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ATTENTION": {
+      "metrics": {
+        "frames": 49,
+        "duration_s": 3.5,
+        "missing_hand_ratio": 0.102,
+        "max_hand_speed": 6.188,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "AU-REVOIR": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.998,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "AUJOURD-HUI": {
+      "metrics": {
+        "frames": 40,
+        "duration_s": 2.857,
+        "missing_hand_ratio": 0.175,
+        "max_hand_speed": 5.097,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "AVANT": {
+      "metrics": {
+        "frames": 18,
+        "duration_s": 1.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.812,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "AVION": {
+      "metrics": {
+        "frames": 42,
+        "duration_s": 3.0,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.659,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BEAU": {
+      "metrics": {
+        "frames": 26,
+        "duration_s": 1.857,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 2.38,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BEBE": {
+      "metrics": {
+        "frames": 16,
+        "duration_s": 1.143,
+        "missing_hand_ratio": 0.125,
+        "max_hand_speed": 1.257,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BIEN": {
+      "metrics": {
+        "frames": 49,
+        "duration_s": 3.5,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.301,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BOIRE": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.216,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BON-APPETIT": {
+      "metrics": {
+        "frames": 16,
+        "duration_s": 1.143,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.131,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BON": {
+      "metrics": {
+        "frames": 27,
+        "duration_s": 1.929,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.456,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BONJOUR": {
+      "metrics": {
+        "frames": 17,
+        "duration_s": 1.214,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.098,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BONNE-JOURNEE": {
+      "metrics": {
+        "frames": 50,
+        "duration_s": 3.571,
+        "missing_hand_ratio": 0.22,
+        "max_hand_speed": 4.658,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BONNE-SOIREE": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.183,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BONSOIR": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.182,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BUREAU": {
+      "metrics": {
+        "frames": 52,
+        "duration_s": 3.714,
+        "missing_hand_ratio": 0.135,
+        "max_hand_speed": 5.119,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "BUS": {
+      "metrics": {
+        "frames": 37,
+        "duration_s": 2.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.748,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "CA-VA": {
+      "metrics": {
+        "frames": 21,
+        "duration_s": 1.5,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.823,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "CAFE": {
+      "metrics": {
+        "frames": 49,
+        "duration_s": 3.5,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.739,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "CHAUD": {
+      "metrics": {
+        "frames": 29,
+        "duration_s": 2.071,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.126,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "CHERCHER": {
+      "metrics": {
+        "frames": 39,
+        "duration_s": 2.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.3,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "CINEMA": {
+      "metrics": {
+        "frames": 24,
+        "duration_s": 1.714,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.969,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "COMBIEN": {
+      "metrics": {
+        "frames": 26,
+        "duration_s": 1.857,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.336,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "COMMENCER": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.045,
+        "max_hand_speed": 4.029,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "COMMENT": {
+      "metrics": {
+        "frames": 25,
+        "duration_s": 1.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.221,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "COMMUNIQUER": {
+      "metrics": {
+        "frames": 49,
+        "duration_s": 3.5,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.665,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "COMPRENDRE": {
+      "metrics": {
+        "frames": 23,
+        "duration_s": 1.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 7.368,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "COMPRIS": {
+      "metrics": {
+        "frames": 37,
+        "duration_s": 2.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 7.192,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "CONTENT": {
+      "metrics": {
+        "frames": 27,
+        "duration_s": 1.929,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.106,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "COUSIN": {
+      "metrics": {
+        "frames": 27,
+        "duration_s": 1.929,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 1.41,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "DANSER": {
+      "metrics": {
+        "frames": 43,
+        "duration_s": 3.071,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.05,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "DE-RIEN": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.809,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "DEMAIN": {
+      "metrics": {
+        "frames": 39,
+        "duration_s": 2.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.618,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "DEMANDER": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.053,
+        "max_hand_speed": 2.432,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "DIFFERENT": {
+      "metrics": {
+        "frames": 34,
+        "duration_s": 2.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.955,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "DIPLOME": {
+      "metrics": {
+        "frames": 39,
+        "duration_s": 2.786,
+        "missing_hand_ratio": 0.128,
+        "max_hand_speed": 5.315,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "DIRE": {
+      "metrics": {
+        "frames": 21,
+        "duration_s": 1.5,
+        "missing_hand_ratio": 0.048,
+        "max_hand_speed": 6.065,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "DOMMAGE": {
+      "metrics": {
+        "frames": 42,
+        "duration_s": 3.0,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.6,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "DONNER": {
+      "metrics": {
+        "frames": 34,
+        "duration_s": 2.429,
+        "missing_hand_ratio": 0.059,
+        "max_hand_speed": 2.385,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "DORMIR": {
+      "metrics": {
+        "frames": 24,
+        "duration_s": 1.714,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.873,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "EAU": {
+      "metrics": {
+        "frames": 42,
+        "duration_s": 3.0,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.346,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ECOLE": {
+      "metrics": {
+        "frames": 39,
+        "duration_s": 2.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.031,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ECRIRE": {
+      "metrics": {
+        "frames": 26,
+        "duration_s": 1.857,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.605,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ELEVE": {
+      "metrics": {
+        "frames": 41,
+        "duration_s": 2.929,
+        "missing_hand_ratio": 0.146,
+        "max_hand_speed": 6.059,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ENFANT": {
+      "metrics": {
+        "frames": 26,
+        "duration_s": 1.857,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.793,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ENTENDANT": {
+      "metrics": {
+        "frames": 37,
+        "duration_s": 2.643,
+        "missing_hand_ratio": 0.243,
+        "max_hand_speed": 5.131,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ETE": {
+      "metrics": {
+        "frames": 27,
+        "duration_s": 1.929,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.293,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "EUX": {
+      "metrics": {
+        "frames": 14,
+        "duration_s": 1.0,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 2.015,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "FAMILLE": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.474,
+        "max_hand_speed": 2.731,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 47 % du temps"
+      ]
+    },
+    "FATIGUE": {
+      "metrics": {
+        "frames": 15,
+        "duration_s": 1.071,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.25,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "FEMME": {
+      "metrics": {
+        "frames": 23,
+        "duration_s": 1.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.907,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "FETE": {
+      "metrics": {
+        "frames": 28,
+        "duration_s": 2.0,
+        "missing_hand_ratio": 0.286,
+        "max_hand_speed": 4.56,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 29 % du temps"
+      ]
+    },
+    "FIER": {
+      "metrics": {
+        "frames": 71,
+        "duration_s": 5.071,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.239,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "signe très long (5.07 s)"
+      ]
+    },
+    "FILLE": {
+      "metrics": {
+        "frames": 38,
+        "duration_s": 2.714,
+        "missing_hand_ratio": 0.105,
+        "max_hand_speed": 5.211,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "FILM": {
+      "metrics": {
+        "frames": 37,
+        "duration_s": 2.643,
+        "missing_hand_ratio": 0.351,
+        "max_hand_speed": 2.726,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 35 % du temps"
+      ]
+    },
+    "FILS": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.575,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "FINIR": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.144,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "FOOT": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.511,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "FRANCAIS": {
+      "metrics": {
+        "frames": 29,
+        "duration_s": 2.071,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.996,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "FRERE": {
+      "metrics": {
+        "frames": 26,
+        "duration_s": 1.857,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 1.222,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "FROID": {
+      "metrics": {
+        "frames": 35,
+        "duration_s": 2.5,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 2.356,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "GARCON": {
+      "metrics": {
+        "frames": 38,
+        "duration_s": 2.714,
+        "missing_hand_ratio": 0.395,
+        "max_hand_speed": 7.643,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 40 % du temps"
+      ]
+    },
+    "GARE": {
+      "metrics": {
+        "frames": 36,
+        "duration_s": 2.571,
+        "missing_hand_ratio": 0.222,
+        "max_hand_speed": 2.699,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "GATEAU": {
+      "metrics": {
+        "frames": 38,
+        "duration_s": 2.714,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.938,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "GENTIL": {
+      "metrics": {
+        "frames": 26,
+        "duration_s": 1.857,
+        "missing_hand_ratio": 0.038,
+        "max_hand_speed": 4.659,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "GRAND-MERE": {
+      "metrics": {
+        "frames": 32,
+        "duration_s": 2.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 2.25,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "GRAND-PERE": {
+      "metrics": {
+        "frames": 34,
+        "duration_s": 2.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 1.691,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "GRAND": {
+      "metrics": {
+        "frames": 18,
+        "duration_s": 1.286,
+        "missing_hand_ratio": 0.278,
+        "max_hand_speed": 2.391,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 28 % du temps"
+      ]
+    },
+    "HABITER": {
+      "metrics": {
+        "frames": 35,
+        "duration_s": 2.5,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.405,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "HIER": {
+      "metrics": {
+        "frames": 15,
+        "duration_s": 1.071,
+        "missing_hand_ratio": 0.067,
+        "max_hand_speed": 5.481,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "HIVER": {
+      "metrics": {
+        "frames": 25,
+        "duration_s": 1.786,
+        "missing_hand_ratio": 0.12,
+        "max_hand_speed": 3.053,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "HOMME": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.282,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "HOPITAL": {
+      "metrics": {
+        "frames": 37,
+        "duration_s": 2.643,
+        "missing_hand_ratio": 0.162,
+        "max_hand_speed": 2.549,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "IL-ELLE": {
+      "metrics": {
+        "frames": 30,
+        "duration_s": 2.143,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 2.648,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "IL-FAIT-BEAU": {
+      "metrics": {
+        "frames": 27,
+        "duration_s": 1.929,
+        "missing_hand_ratio": 0.074,
+        "max_hand_speed": 2.752,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "IL-NEIGE": {
+      "metrics": {
+        "frames": 35,
+        "duration_s": 2.5,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.287,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "IL-PLEUT": {
+      "metrics": {
+        "frames": 35,
+        "duration_s": 2.5,
+        "missing_hand_ratio": 0.429,
+        "max_hand_speed": 3.71,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 43 % du temps"
+      ]
+    },
+    "IL-Y-A-DU-VENT": {
+      "metrics": {
+        "frames": 35,
+        "duration_s": 2.5,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.941,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "INVITER": {
+      "metrics": {
+        "frames": 27,
+        "duration_s": 1.929,
+        "missing_hand_ratio": 0.037,
+        "max_hand_speed": 3.737,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "J-AI": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.131,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "J-AIME": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.775,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JAMAIS": {
+      "metrics": {
+        "frames": 61,
+        "duration_s": 4.357,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.482,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "signe très long (4.36 s)"
+      ]
+    },
+    "JE-CONNAIS": {
+      "metrics": {
+        "frames": 34,
+        "duration_s": 2.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.396,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JE-CROIS": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 8.94,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "saut brusque d'une main (8.9 largeurs d'épaules/s)"
+      ]
+    },
+    "JE-N-AI-PAS": {
+      "metrics": {
+        "frames": 38,
+        "duration_s": 2.714,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.978,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JE-N-AIME-PAS": {
+      "metrics": {
+        "frames": 23,
+        "duration_s": 1.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.963,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JE-NE-CONNAIS-PAS": {
+      "metrics": {
+        "frames": 42,
+        "duration_s": 3.0,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.778,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JE-NE-PEUX-PAS": {
+      "metrics": {
+        "frames": 38,
+        "duration_s": 2.714,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.145,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JE-NE-SAIS-PAS": {
+      "metrics": {
+        "frames": 41,
+        "duration_s": 2.929,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.554,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JE-NE-VEUX-PAS": {
+      "metrics": {
+        "frames": 41,
+        "duration_s": 2.929,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.861,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JE-PEUX": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 8.159,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "saut brusque d'une main (8.2 largeurs d'épaules/s)"
+      ]
+    },
+    "JE-SAIS": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.86,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JE-SUIS-D-ACCORD": {
+      "metrics": {
+        "frames": 40,
+        "duration_s": 2.857,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.742,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JE-VEUX": {
+      "metrics": {
+        "frames": 16,
+        "duration_s": 1.143,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.629,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "JEUNE": {
+      "metrics": {
+        "frames": 13,
+        "duration_s": 0.929,
+        "missing_hand_ratio": 0.308,
+        "max_hand_speed": 2.227,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 31 % du temps"
+      ]
+    },
+    "JOUER": {
+      "metrics": {
+        "frames": 45,
+        "duration_s": 3.214,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.721,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "LANGUE": {
+      "metrics": {
+        "frames": 25,
+        "duration_s": 1.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 7.12,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "LIVRE": {
+      "metrics": {
+        "frames": 32,
+        "duration_s": 2.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 1.271,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "LSF": {
+      "metrics": {
+        "frames": 52,
+        "duration_s": 3.714,
+        "missing_hand_ratio": 0.077,
+        "max_hand_speed": 4.528,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MADAME": {
+      "metrics": {
+        "frames": 35,
+        "duration_s": 2.5,
+        "missing_hand_ratio": 0.086,
+        "max_hand_speed": 5.148,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MAINTENANT": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.497,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MAISON": {
+      "metrics": {
+        "frames": 37,
+        "duration_s": 2.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.939,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MALADE": {
+      "metrics": {
+        "frames": 34,
+        "duration_s": 2.429,
+        "missing_hand_ratio": 0.441,
+        "max_hand_speed": 2.743,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 44 % du temps"
+      ]
+    },
+    "MALENTENDANT": {
+      "metrics": {
+        "frames": 41,
+        "duration_s": 2.929,
+        "missing_hand_ratio": 0.146,
+        "max_hand_speed": 6.353,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MAMAN": {
+      "metrics": {
+        "frames": 21,
+        "duration_s": 1.5,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 0.546,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MANGER": {
+      "metrics": {
+        "frames": 27,
+        "duration_s": 1.929,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.464,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MARIER": {
+      "metrics": {
+        "frames": 23,
+        "duration_s": 1.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.87,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MATIN": {
+      "metrics": {
+        "frames": 16,
+        "duration_s": 1.143,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.658,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MAUVAIS": {
+      "metrics": {
+        "frames": 28,
+        "duration_s": 2.0,
+        "missing_hand_ratio": 0.5,
+        "max_hand_speed": 3.149,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 50 % du temps"
+      ]
+    },
+    "MECHANT": {
+      "metrics": {
+        "frames": 18,
+        "duration_s": 1.286,
+        "missing_hand_ratio": 0.056,
+        "max_hand_speed": 4.343,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MEDECIN": {
+      "metrics": {
+        "frames": 46,
+        "duration_s": 3.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.696,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MER": {
+      "metrics": {
+        "frames": 40,
+        "duration_s": 2.857,
+        "missing_hand_ratio": 0.125,
+        "max_hand_speed": 5.667,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MERCI": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.12,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MIDI": {
+      "metrics": {
+        "frames": 46,
+        "duration_s": 3.286,
+        "missing_hand_ratio": 0.391,
+        "max_hand_speed": 5.015,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 39 % du temps"
+      ]
+    },
+    "MOI": {
+      "metrics": {
+        "frames": 14,
+        "duration_s": 1.0,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 0.509,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MON": {
+      "metrics": {
+        "frames": 21,
+        "duration_s": 1.5,
+        "missing_hand_ratio": 0.19,
+        "max_hand_speed": 0.723,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MONSIEUR": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.05,
+        "max_hand_speed": 6.28,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "MONTAGNE": {
+      "metrics": {
+        "frames": 38,
+        "duration_s": 2.714,
+        "missing_hand_ratio": 0.211,
+        "max_hand_speed": 4.1,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "NAGER": {
+      "metrics": {
+        "frames": 41,
+        "duration_s": 2.929,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.522,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "NON-MERCI": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.991,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "NON": {
+      "metrics": {
+        "frames": 32,
+        "duration_s": 2.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.899,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "NOUS": {
+      "metrics": {
+        "frames": 14,
+        "duration_s": 1.0,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.773,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "ONCLE": {
+      "metrics": {
+        "frames": 31,
+        "duration_s": 2.214,
+        "missing_hand_ratio": 0.032,
+        "max_hand_speed": 2.626,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "OU": {
+      "metrics": {
+        "frames": 18,
+        "duration_s": 1.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.546,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "OUBLIER": {
+      "metrics": {
+        "frames": 23,
+        "duration_s": 1.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 7.133,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "OUI": {
+      "metrics": {
+        "frames": 23,
+        "duration_s": 1.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.392,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PAIN": {
+      "metrics": {
+        "frames": 24,
+        "duration_s": 1.714,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.878,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PAPA": {
+      "metrics": {
+        "frames": 15,
+        "duration_s": 1.071,
+        "missing_hand_ratio": 0.133,
+        "max_hand_speed": 4.583,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PARDON": {
+      "metrics": {
+        "frames": 25,
+        "duration_s": 1.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 2.961,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PAREIL": {
+      "metrics": {
+        "frames": 36,
+        "duration_s": 2.571,
+        "missing_hand_ratio": 0.139,
+        "max_hand_speed": 4.153,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PARENT": {
+      "metrics": {
+        "frames": 30,
+        "duration_s": 2.143,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 1.177,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PARIS": {
+      "metrics": {
+        "frames": 74,
+        "duration_s": 5.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 2.649,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "signe très long (5.29 s)"
+      ]
+    },
+    "PARTIR": {
+      "metrics": {
+        "frames": 25,
+        "duration_s": 1.786,
+        "missing_hand_ratio": 0.04,
+        "max_hand_speed": 6.431,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PAS-COMPRIS": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 8.333,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "saut brusque d'une main (8.3 largeurs d'épaules/s)"
+      ]
+    },
+    "PAS-CONTENT": {
+      "metrics": {
+        "frames": 25,
+        "duration_s": 1.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.291,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PAS-D-ACCORD": {
+      "metrics": {
+        "frames": 45,
+        "duration_s": 3.214,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.869,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PAS-GRAVE": {
+      "metrics": {
+        "frames": 41,
+        "duration_s": 2.929,
+        "missing_hand_ratio": 0.22,
+        "max_hand_speed": 5.485,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PAYER": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.045,
+        "max_hand_speed": 2.022,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PETIT": {
+      "metrics": {
+        "frames": 21,
+        "duration_s": 1.5,
+        "missing_hand_ratio": 0.286,
+        "max_hand_speed": 3.132,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 29 % du temps"
+      ]
+    },
+    "PEUR": {
+      "metrics": {
+        "frames": 39,
+        "duration_s": 2.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.781,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PHOTO": {
+      "metrics": {
+        "frames": 32,
+        "duration_s": 2.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.46,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PLEURER": {
+      "metrics": {
+        "frames": 37,
+        "duration_s": 2.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.046,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "POURQUOI": {
+      "metrics": {
+        "frames": 23,
+        "duration_s": 1.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 7.014,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PRENOM": {
+      "metrics": {
+        "frames": 25,
+        "duration_s": 1.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.058,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PRINTEMPS": {
+      "metrics": {
+        "frames": 29,
+        "duration_s": 2.071,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.416,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "PROFESSEUR": {
+      "metrics": {
+        "frames": 37,
+        "duration_s": 2.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 3.532,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "QUAND": {
+      "metrics": {
+        "frames": 25,
+        "duration_s": 1.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.797,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "QUI": {
+      "metrics": {
+        "frames": 35,
+        "duration_s": 2.5,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.062,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "QUOI": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.911,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "REGARDER": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.05,
+        "max_hand_speed": 5.663,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "RENCONTRER": {
+      "metrics": {
+        "frames": 23,
+        "duration_s": 1.643,
+        "missing_hand_ratio": 0.043,
+        "max_hand_speed": 2.766,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "RESTAURANT": {
+      "metrics": {
+        "frames": 41,
+        "duration_s": 2.929,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 1.29,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "RETARD": {
+      "metrics": {
+        "frames": 32,
+        "duration_s": 2.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 2.659,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "RIRE": {
+      "metrics": {
+        "frames": 40,
+        "duration_s": 2.857,
+        "missing_hand_ratio": 0.175,
+        "max_hand_speed": 8.51,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "saut brusque d'une main (8.5 largeurs d'épaules/s)"
+      ]
+    },
+    "S-IL-VOUS-PLAIT": {
+      "metrics": {
+        "frames": 45,
+        "duration_s": 3.214,
+        "missing_hand_ratio": 0.089,
+        "max_hand_speed": 4.209,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "SIGNE": {
+      "metrics": {
+        "frames": 40,
+        "duration_s": 2.857,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.268,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "SOEUR": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 0.801,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "SOIR": {
+      "metrics": {
+        "frames": 18,
+        "duration_s": 1.286,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.003,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "SOLEIL": {
+      "metrics": {
+        "frames": 44,
+        "duration_s": 3.143,
+        "missing_hand_ratio": 0.205,
+        "max_hand_speed": 7.752,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "SOURD": {
+      "metrics": {
+        "frames": 37,
+        "duration_s": 2.643,
+        "missing_hand_ratio": 0.162,
+        "max_hand_speed": 5.994,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "SOUVENT": {
+      "metrics": {
+        "frames": 37,
+        "duration_s": 2.643,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.013,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "STAGE": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.293,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "SUPER": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.361,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "SYMPATHIQUE": {
+      "metrics": {
+        "frames": 35,
+        "duration_s": 2.5,
+        "missing_hand_ratio": 0.343,
+        "max_hand_speed": 6.683,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 34 % du temps"
+      ]
+    },
+    "TANTE": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 0.726,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "TARD": {
+      "metrics": {
+        "frames": 36,
+        "duration_s": 2.571,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 2.953,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "TOI": {
+      "metrics": {
+        "frames": 12,
+        "duration_s": 0.857,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 0.346,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "TON": {
+      "metrics": {
+        "frames": 14,
+        "duration_s": 1.0,
+        "missing_hand_ratio": 0.143,
+        "max_hand_speed": 2.988,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "TOT": {
+      "metrics": {
+        "frames": 31,
+        "duration_s": 2.214,
+        "missing_hand_ratio": 0.097,
+        "max_hand_speed": 3.975,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "TOUJOURS": {
+      "metrics": {
+        "frames": 32,
+        "duration_s": 2.286,
+        "missing_hand_ratio": 0.062,
+        "max_hand_speed": 3.986,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "TOUT-LE-MONDE": {
+      "metrics": {
+        "frames": 19,
+        "duration_s": 1.357,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.352,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "TRAIN": {
+      "metrics": {
+        "frames": 38,
+        "duration_s": 2.714,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.43,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "TRAVAILLER": {
+      "metrics": {
+        "frames": 22,
+        "duration_s": 1.571,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.542,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "TRISTE": {
+      "metrics": {
+        "frames": 24,
+        "duration_s": 1.714,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 6.634,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "VACANCES": {
+      "metrics": {
+        "frames": 21,
+        "duration_s": 1.5,
+        "missing_hand_ratio": 0.095,
+        "max_hand_speed": 4.571,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "VELO": {
+      "metrics": {
+        "frames": 52,
+        "duration_s": 3.714,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 4.296,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "VENIR": {
+      "metrics": {
+        "frames": 21,
+        "duration_s": 1.5,
+        "missing_hand_ratio": 0.143,
+        "max_hand_speed": 4.327,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "VILLE": {
+      "metrics": {
+        "frames": 39,
+        "duration_s": 2.786,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.218,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "VOISIN": {
+      "metrics": {
+        "frames": 20,
+        "duration_s": 1.429,
+        "missing_hand_ratio": 0.05,
+        "max_hand_speed": 3.442,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "VOITURE": {
+      "metrics": {
+        "frames": 27,
+        "duration_s": 1.929,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.11,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "VOUS": {
+      "metrics": {
+        "frames": 15,
+        "duration_s": 1.071,
+        "missing_hand_ratio": 0.0,
+        "max_hand_speed": 5.928,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": []
+    },
+    "WEEK-END": {
+      "metrics": {
+        "frames": 36,
+        "duration_s": 2.571,
+        "missing_hand_ratio": 0.361,
+        "max_hand_speed": 2.943,
+        "missing_face_ratio": 0.0
+      },
+      "alerts": [
+        "main absente 36 % du temps"
+      ]
+    }
+  }
+}
